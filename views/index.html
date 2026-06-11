@@ -1,32 +1,39 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Secure Real-Time Multiplayer Game</title>
-    <meta
-      name="description"
-      content="An example for the fCC InfoSec Secure Real-Time Multiplayer Game project"
-    />
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="../public/style.css" type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap" rel="stylesheet">
-    <script src="/socket.io/socket.io.js"></script>
-  </head>
-  <body>
-    <header>
-      <h1>Secure Real Time Multiplayer Game</h1>
-    </header>
-    <hr style="margin: 25px" />
-    <div class="container">
-      <canvas 
-        ref="game"
-        id="game-window" 
-        width="640" 
-        height="480"
-      >
-      </canvas>
-    </div>
-  </body>
-  <script src="../public/game.mjs" type="module"></script>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Multiplayer Game</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #1a1a2e;
+      color: #eee;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      gap: 10px;
+    }
+    h1 { font-size: 1.8rem; color: #e94560; }
+    #rank-display { font-size: 1.1rem; color: #a8dadc; font-weight: bold; }
+    #game-window {
+      background: #16213e;
+      border: 2px solid #e94560;
+      border-radius: 4px;
+      display: block;
+    }
+    p { font-size: 0.9rem; color: #888; }
+  </style>
+</head>
+<body>
+  <h1>⚔️ Secure Multiplayer Game</h1>
+  <p id="rank-display">Rank: —</p>
+  <canvas id="game-window" width="800" height="600"></canvas>
+  <p>Move with <strong>WASD</strong> or <strong>Arrow Keys</strong></p>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/public/game.mjs" type="module"></script>
+</body>
 </html>
